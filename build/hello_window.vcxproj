@@ -335,6 +335,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClInclude Include="C:\Users\Nikolai\Documents\VSCode\Boids\src\config.h" />
     <ClCompile Include="C:\Users\Nikolai\Documents\VSCode\Boids\src\main.cpp" />
     <ClCompile Include="C:\Users\Nikolai\Documents\VSCode\Boids\src\glad.c" />
+    <ClCompile Include="C:\Users\Nikolai\Documents\VSCode\Boids\src\triangle_mesh.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
