@@ -1,0 +1,3 @@
+C:/Users/Nikolai/Documents/VSCode/Boids/build/CMakeFiles/hello_window.dir
+C:/Users/Nikolai/Documents/VSCode/Boids/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Nikolai/Documents/VSCode/Boids/build/CMakeFiles/ZERO_CHECK.dir
